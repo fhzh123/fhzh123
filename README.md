@@ -6,15 +6,29 @@
 - Ask me about kyohoon.jin@selectstar.ai | [[Resume]](https://kyohoon.app/resume) [[Google Scholar]](https://scholar.google.com/citations?user=l-y1_AkAAAAJ) [[LinkedIn]](https://www.linkedin.com/in/kyohoon/)
 
 # 💼 Experience
-* AI Research Engineer, Team Lead (AI Research Team 1), Selectstar
-  * Date: Mar. 2025 to Current
-  * Role: Vertical AI용 데이터 수집·정제 및 파이프라인 자동화 에이전트 개발, AI 모델 운영 모니터링, 맞춤형 벤치마크 생성 및 문서 구조 계층화 연구
-* Student Researcher (Ph.D. & M.S.), Intelligent Information Processing Lab, Chung-Ang University
-  * Date: Mar. 2019 to Feb. 2025
-  * Role: 반사실적 텍스트 데이터 증강을 통한 편향·과적합 완화, 한국 고문서 복원·번역·분석 연구
-* Business Statistics Analyst Intern, Davich Optical
-  * Date: Jul. 2017 to Nov. 2017
-  * Role: 매출 데이터 분석 및 시각화, 사내 BI 시스템 구축 및 행사 운영 보조
+
+### Selectstar
+
+**AI Research Engineer · Mar 2025 – Present**
+
+I lead AI Research Team 1. We build agents that collect and clean domain-specific data and assemble the pipelines used to develop Vertical AI systems.
+
+- Led the development of a system that generates custom evaluation benchmarks from a customer's model or source documents. My research on difficulty-controlled RAG evaluation datasets includes GRADE and MHTS. [[GRADE, EMNLP 2025 Findings]](https://aclanthology.org/2025.findings-emnlp.236/) [[MHTS, LREC 2026]](https://aclanthology.org/2026.lrec-1.403/)
+- Helped build DATUMO Observability's dashboard for monitoring chatbot conversations. I researched topic segmentation, conversation visualization, and category discovery, and worked on prompt design and service integration for the MVP. [[DATUMO Observability]](https://docs.datumo.com/en/docs/observability/core-concept)
+- Studied how to represent structure within and across documents and built preprocessing pipelines for text, images, and tables. [[Document Parsing Research]](https://kyohoon.app/work/demos/document-parsing/)
+
+### Chung-Ang University
+
+**Graduate Researcher, Intelligent Information Processing Lab · Mar 2019 – Feb 2025**
+
+- **Ph.D.** Developed counterfactual text augmentation methods to reduce models' reliance on spurious correlations and limit overfitting. [[CoBA, EMNLP 2025]](https://aclanthology.org/2025.emnlp-main.520/)
+- **M.S.** Developed NLP models to restore, translate, and analyze Korean historical documents, including the *Annals of the Joseon Dynasty*. [[NAACL 2021]](https://aclanthology.org/2021.naacl-main.317/) [[Applied Sciences 2020]](https://www.mdpi.com/2076-3417/10/21/7939)
+
+### Davich Optical
+
+**Business Statistics Analyst Intern, Management Planning · Jul 2017 – Nov 2017**
+
+Analyzed and visualized sales data, helped build an internal business intelligence system, and supported franchisee training and company events.
 
 # 🎓 Education
 * Ph.D. in Image Science and Arts, Chung-Ang University (Mar. 2021 to Feb. 2025, GPA 4.20/4.5) [[Thesis]](https://library.cau.ac.kr/search/i-discovery/9670635)
