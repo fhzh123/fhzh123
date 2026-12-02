@@ -3,7 +3,23 @@
 - I'm an AI Research Engineer at Selectstar, where I lead AI Research Team 1 and develop agents for data collection, cleaning, and pipeline development for Vertical AI.
 - I received both my M.S. and Ph.D. degrees from the Department of Image Science and Arts at Chung-Ang University.
 - My research interests include RAG evaluation, knowledge graphs, and counterfactual text augmentation.
-- Ask me about kyohoon.jin@selectstar.ai | [[Resume]](https://kyohoon.app/resume)
+- Ask me about kyohoon.jin@selectstar.ai | [[Resume]](https://kyohoon.app/resume) [[Google Scholar]](https://scholar.google.com/citations?user=l-y1_AkAAAAJ) [[LinkedIn]](https://www.linkedin.com/in/kyohoon/)
+
+# 💼 Experience
+* AI Research Engineer, Team Lead (AI Research Team 1), Selectstar
+  * Date: Mar. 2025 to Current
+  * Role: Vertical AI용 데이터 수집·정제 및 파이프라인 자동화 에이전트 개발, AI 모델 운영 모니터링, 맞춤형 벤치마크 생성 및 문서 구조 계층화 연구
+* Student Researcher (Ph.D. & M.S.), Intelligent Information Processing Lab, Chung-Ang University
+  * Date: Mar. 2019 to Feb. 2025
+  * Role: 반사실적 텍스트 데이터 증강을 통한 편향·과적합 완화, 한국 고문서 복원·번역·분석 연구
+* Business Statistics Analyst Intern, Davich Optical
+  * Date: Jul. 2017 to Nov. 2017
+  * Role: 매출 데이터 분석 및 시각화, 사내 BI 시스템 구축 및 행사 운영 보조
+
+# 🎓 Education
+* Ph.D. in Image Science and Arts, Chung-Ang University (Mar. 2021 to Feb. 2025, GPA 4.20/4.5) [[Thesis]](https://library.cau.ac.kr/search/i-discovery/9670635)
+* M.S. in Image Science and Arts, Chung-Ang University (Mar. 2019 to Feb. 2021, GPA 4.38/4.5) [[Thesis]](https://library.cau.ac.kr/search/i-discovery/9383361)
+* B.S. in Applied Statistics, Gachon University (Mar. 2013 to Feb. 2019, GPA 3.65/4.5)
 
 # 📜 Publications
 ## 🌏 International Publications (국제 저널 및 학회)
@@ -22,9 +38,9 @@
 * Jeongsoo Lee, Daeyong Kwon, **Kyohoon Jin**, JunNyeong Jeong, Minwoo Sim and Minwoo Kim "MHTS: Multi-Hop Tree Structure Framework for Generating Difficulty-Controllable QA Datasets for RAG Evaluation", The Fifteenth Language Resources and Evaluation Conference (LREC 2026) [[Link]](https://aclanthology.org/2026.lrec-1.403/)
 * Kyeonghyun Kim, Jinhee Jang, Juhwan Choi, Yoonji Lee, **Kyohoon Jin** and YoungBin Kim "Plug-in and Fine-tuning: Bridging the Gap between Small Language Models and Large Language Models" The 63rd Annual Meeting of the Association for Computational Linguistics (ACL) [[Link]](https://aclanthology.org/2025.acl-long.271/)
 * Jungmin Yun, Juhwan Choi, **Kyohoon Jin**, Soojin Jang, Jinhee Jang and Youngbin Kim "SummPilot: Bridging Efficiency and Customization for Interactive Summarization System" 39th Annual AAAI Conference on Artificial Intelligence (AAAI) Demonstration [[Link]](https://ojs.aaai.org/index.php/AAAI/article/view/35380)
-* Sangmin Song, Juhyoung Park, Juhwan Choi, Junho Lee, **Kyohoon Jin** and Youngbin Kim "Korean Football In-game Conversation State Tracking Dataset for Dialogue and Turn Level Evaluation", 2025 Engineering Applications of Artificial Intelligence (EAAI) [[Link]](https://www.sciencedirect.com/science/article/abs/pii/S0952197624017305)
+* Sangmin Song, Juhyoung Park, Juhwan Choi, Junho Lee, **Kyohoon Jin** and Youngbin Kim "Korean Football In-game Conversation State Tracking Dataset for Dialogue and Turn Level Evaluation", 2025 Engineering Applications of Artificial Intelligence (EAAI) [[Link]](https://www.sciencedirect.com/science/article/abs/pii/S0952197624017305) [[Code]](https://github.com/ezzy4me/KICK)
 * Juhwan Choi, Jungmin Yun, **Kyohoon Jin** and Youngbin Kim "Multi-News+: Cost-efficient Dataset Cleansing via LLM-based Data Annotation”, The 2024 Conference on Empirical Methods in Natural Language Processing" (EMNLP 2024) [[Link]](https://aclanthology.org/2024.emnlp-main.2/)
-* Seunguk Yu, Yeonghwa Kim, **Kyohoon Jin** and Youngbin Kim "ETA: Enriching Typos Automatically from Real-World Corpora for Few-Shot Learning" 2024 International Conference On Consumer Electronics Asia (ICCE-Asia) [[Link]](https://ieeexplore.ieee.org/document/10773956)
+* Seunguk Yu, Yeonghwa Kim, **Kyohoon Jin** and Youngbin Kim "ETA: Enriching Typos Automatically from Real-World Corpora for Few-Shot Learning" 2024 International Conference on Consumer Electronics Asia (ICCE-Asia 2024) [[Link]](https://ieeexplore.ieee.org/document/10773956)
 * Juhwan Choi, **Kyohoon Jin**, Junho Lee, Sangmin Song and Youngbin Kim "AutoAugment Is What You Need: Enhancing Rule-based Augmentation Methods in Low-resource Regimes", 2024 European Chapter of the Association for Computational Linguistics (EACL) Student Research Workshop [[Link]](https://aclanthology.org/2024.eacl-srw.1/)
 * Juhwan Choi, Eunju Lee, **Kyohoon Jin** and Youngbin Kim "GPTs Are Multilingual Annotators for Sequence Generation Tasks", 2024 European Chapter of the Association for Computational Linguistics (EACL) Findings [[Link]](https://aclanthology.org/2024.findings-eacl.2/)
 * Yeonghwa Kim, Jooweon Choi, Jungmin Yun, **Kyohoon Jin** and Youngbin Kim "Time-Enhanced Recommendations: Capturing Dynamic User Preferences through Time-aware Reviews", 2023 International Conference On Consumer Electronics Asia (ICCE-Asia) [[Link]](https://ieeexplore.ieee.org/xpl/conhome/10326218/proceeding)
@@ -66,7 +82,7 @@
 * Juhwan Choi, **Kyohoon Jin**, Junho Lee, Sangmin Song and Youngbin Kim "소프트 라벨을 적용한 규칙 기반 텍스트 데이터 증강 기법 (Applying Soft Label to Rule-based Text Data Augmentation Methods)", 2023 Summer Annual Conference of IEIE [[Link]](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11522820)
 * Seunguk Yu, Juhwan Choi, Heejae Suh, **Kyohoon Jin** and Youngbin Kim "KITE: 한국어 고의 오탈자를 활용한 텍스트 데이터 증강 방법론 (KITE: Text Data Augmentation Methods using Korean Intentional Typographical Errors)", Proceedings of HCI Korea 2023 [[Link]](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11229656)
 * Junho Lee, Sangmin Song, Juhwan Choi, Juhyoung Park, **Kyohoon Jin**, Youngbin Kim "낯선 데이터를 활용한 과잉신뢰 완화 텍스트 증강 기법 (Text Augmentation to Mitigate Overconfidence through Unfamiliar Data)", Proceedings of HCI Korea 2023 [[Link]](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11229641)
-* Yuchul Shin, **Kyohoon Jin**, Juhwan Choi, Junho Lee, Soojin Jang and Youngbin Kim "Semantic Preservation and Natural Language Data Augmentation via Variational Autoencoder", 2022 TechART  [[Link]](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002895235)
+* Yuchul Shin, **Kyohoon Jin**, Juhwan Choi, Junho Lee, Soojin Jang and Youngbin Kim "Semantic Preservation and Natural Language Data Augmentation via Variational Autoencoder", 2022 TechART, Vol. 9, No. 3 [[Link]](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002895235)
 
 # 📊 Projects
 ## 🏢 Main Projects
@@ -77,7 +93,11 @@
 * DATUMO 플랫폼 내 모니터링 대시보드 개발 [[Link]](https://docs.datumo.com/en/docs/observability/core-concept)
   * Sponsor: 셀렉트스타
   * Date: Feb. 2026 to Aug. 2026
-  * Role: 대화 주제 분할, 대화 시각화(KG-Neighbor), 카테고리 탐색 연구 및 Observability MVP 서비스 연동
+  * Role: 대화 주제 분할, 대화 시각화(KG-Neighbor), 카테고리 탐색 연구 및 Observability MVP 프롬프트 구성·서비스 연동
+* 기업 문서 내 텍스트, 이미지, 표 추출을 위한 OCR & DLA 원천기술 개발 [[Demo]](https://kyohoon.app/work/demos/document-parsing/)
+  * Sponsor: 셀렉트스타
+  * Date: Jan. 2026 to Current
+  * Role: 기업 문서 레이아웃 분석 및 작업 목적에 따라 분할 단위를 제어하는 Policy-Adaptive DLA 연구
 * 독자 AI 파운데이션 모델 프로젝트 (SKT 컨소시엄) [[News]](https://news.sktelecom.com/219714)
   * Sponsor: SKT 컨소시엄
   * Date: Oct. 2025 to Current
@@ -106,7 +126,7 @@
 * Neural Journalism: 빅데이터와 딥러닝 기반 차세대 저널리즘 연구
   * Sponsor: Ministry of Science and ICT; 과학기술정보통신부; 우수신진연구
   * Date: Mar. 2022 to Feb. 2025
-  * Role: 개인화된 뉴스 요약 알고리즘 개발
+  * Role: T5와 GPT API를 활용한 사용자 맞춤형 뉴스 요약 모델 개발
 * 실증 공항환경 단일 카메라 영상에 강인한 사람 식별 및 추적 핵심 기술 개발
   * Sponsor: Ministry of Science and ICT; 과학기술정보통신부; 관세행정 현장 맞춤형 기술개발 사업
   * Date: Apr. 2022 to Dec. 2023
@@ -114,11 +134,11 @@
 * 소통약자의 소통능력 및 사회성 증진을 위한 음악활동 기반의 기능성 콘텐츠 플랫폼 개발 [[Link]](http://bumo.or.kr/bbs/board.php?bo_table=B41&wr_id=783&view_branch=&meCounse=)
   * Sponser: Ministry of Culture, Sports and Tourism; 문화체육관광부; 디지털치료교육 플랫폼 개발 연구 사업
   * Date: Mar. 2022 to Dec. 2023
-  * Role: 데이터 전처리 및 모델 코드 관련 자문 진행
+  * Role: Pose Estimation 모델 개발 보조 및 데이터 증강
 * 광학 위성 영상 Labeling Dataset 구축
   * Sponsor: Korea Aerospace Research Institute (KARI); 항공우주연구원; 연구용역사업
   * Date: Sep. 2021 to Dec. 2021
-  * Role: Semantic Segmentation Labeling 진행
+  * Role: 광학 위성 영상 라벨링 및 Semantic Segmentation 모델 개발 보조
 * 지능형 사물 에너지 (iEoT) 반도체 시스템 융합 다빈치형 인력양성 [[Link]](http://ieot.cau.ac.kr/main.do)
   * Sponsor: Ministry of Science and ICT; 과학기술정보통신부; 시스템반도체 융합전문인력 육성사업
   * Date: Sep. 2021 to Current
@@ -126,30 +146,39 @@
 * 작업현장 안전 데이터 사업
   * Sponsor: Ministry of Science and ICT and National Information Society Agency (NIA); AI학습용 데이터 구축 사업
   * Date: May. 2021 to Feb. 2022
-  * Role: GNN을 활용한 Scene Graph생성
+  * Role: 건설현장 객체 탐지를 위한 데이터 정제·증강, 탐지 객체 기반 Image Captioning 모델 개발 및 GNN을 활용한 Scene Graph 생성
 * 전시 관람객 예측 플랫폼 [[Link]](https://news.seoul.go.kr/economy/archives/521164)
   * Sponsor: Seoul Business Agency (SBA); 서울시 산학연 협력사업 테스트베드; 실증지원 사업
   * Date: Dec. 2020 to Feb. 2022
-  * Role: Natural Language Process 총괄 (Image Captioning 알고리즘 개발 및 검증, Topic Modeling 알고리즘 개발 및 검증)
+  * Role: SNS 데이터 수집·분석, Image Captioning 및 Topic Modeling, 전시 관람객 수 예측 모델 개발
 * 주행 환경 정적 객체 인지 AI 데이터
   * Sponsor: National Information Society Agency (NIA); 인공지능 학습용 데이터 구축 사업
   * Performance: 1 Domestic Publications
-  * Date: Sep. 2020 to Dec. 2020
+  * Date: Sep. 2020 to Dec. 2022
   * Role: CycleGAN을 활용한 Data Augmentation
 * 건설작업장 안전 방해물 검출 시스템
   * Sponsor: National Research Foundation of Korea (NRF) and National IT Industry Promotion Agency (NIPA); 일반공동 연구지원사업
-  * Performance: 2 Publications (Under Review)
-  * Date: Mar. 2019 to Feb. 2021
-  * Role: YOLACT를 활용한 건설현장 Semantic Segmentation 및 CycleGAN을 활용한 Data Augmentation
+  * Date: Apr. 2020 to Feb. 2021
+  * Role: YOLACT 기반 건설현장 Semantic Segmentation, 기상 조건을 반영한 데이터 전처리 및 증강
+* 지능형 도로구조물 시공품질관리기술 개발
+  * Sponsor: 국토교통과학기술진흥원
+  * Date: Apr. 2020 to Feb. 2021
+  * Role: 교량 센서 데이터를 활용한 1D-CNN 및 Transformer 기반 균열 예측 모델 개발
 * 인공지능을 활용한 다문화가정 언어교육 [[Code]](https://github.com/fhzh123/cft_text)
   * Sponsor: BrainKorea21(BK21); Cross Functional Team (CFT) Project
   * Date: Sep. 2019 to Feb. 2020
-  * Role: 어린이들의 언어 수준 파악 알고리즘 개발 및 언어 교육 내용 시각화
+  * Role: 다문화가정 아동의 언어 수준 분석, 맞춤형 문법 교정 모델 및 교육 내용 시각화
 * Korean Historical Document Translation and Analysis [[News]](https://www.job-post.co.kr/news/articleView.html?idxno=19302)
   * Sponsor: BrainKorea21(BK21); Cross Functional Team (CFT) Project
   * Performance: 2 Publications and 2 Domestic Publications
   * Date: Mar. 2019 to Feb. 2021
   * Role: Transformer기반의 Multi-task learning을 활용한 신경망 기계 번역 모델 개발 및 고도화
+
+# 📑 Patents
+* 의미 기반 텍스트 삼중 구조를 이용한 편향 완화를 위한 데이터 증강 방법 및 이를 수행하기 위한 컴퓨팅 장치
+* 결정 경계 인식 및 재구성을 통한 데이터 다양성 증강방법 및 장치 (KR 출원 10-2024-0125768, Sep. 2024) [[Link]](https://bk21four.cau.ac.kr/gsaim/bm/bm_1.php)
+* 이미지 스타일 변형 장치 및 방법 (KR 등록 10-2668116, May 2024)
+* 교통 흐름 예측 장치 및 방법 (KR 등록 10-2614118, Dec. 2023)
 
 # 🏆 Award
 * [우수 논문상] Best Paper Award, 2023 대한전자공학회, "한국어 자소 특화 토큰화 및 평가 지표를 통한 복합된 형태의 한국어 문법 오류 수정 (Korean Grammatical Error Correction for Complex Error Types with Tokenizing & Metrics Specialized in Korean Phonemes)"
